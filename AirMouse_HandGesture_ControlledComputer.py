@@ -11,7 +11,7 @@ CLICK_DELAY = 0.5
 pinch_active = False
 
 
-VOLUME_DELAY = 0.3  # seconds
+VOLUME_DELAY = 0.3  
 last_vol_time = 0
 
 
@@ -63,7 +63,7 @@ def volume_down():
 def take_screenshot(frame):
     filename = f"screenshot_{int(time.time())}.png"
     cv2.imwrite(filename, frame)
-    print(f"✅ Screenshot saved: {filename}")
+    print(f" Screenshot saved: {filename}")
 
 while True:
     ret,frame=video.read()
